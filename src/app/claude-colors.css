@@ -1,0 +1,82 @@
+/* Claude Color Scheme - Official Brand Colors */
+:root {
+  /* Typography */
+  --font-space-grotesk: 'Space Grotesk', sans-serif;
+  --font-primary: var(--font-space-grotesk);
+  
+  /* Primary Colors */
+  --claude-crail: #C15F3C;      /* Signature orange */
+  --claude-cloudy: #B1ADA1;      /* Muted beige/gray */
+  --claude-pampas: #F4F3EE;      /* Cream/off-white */
+  --claude-white: #FFFFFF;       /* Pure white */
+  
+  /* Extended Palette */
+  --claude-crail-dark: #A04F32;  /* Darker orange for hover states */
+  --claude-crail-light: #D17A5A; /* Lighter orange for accents */
+  --claude-cloudy-dark: #9A9689; /* Darker beige for hover states */
+  --claude-cloudy-light: #C8C4B8; /* Lighter beige for subtle elements */
+  
+  /* Semantic Colors */
+  --claude-primary: var(--claude-crail);
+  --claude-secondary: var(--claude-cloudy);
+  --claude-background: var(--claude-pampas);
+  --claude-surface: var(--claude-white);
+  
+  /* Text Colors */
+  --claude-text-primary: #1a1a1a;
+  --claude-text-secondary: #4a4a4a;
+  --claude-text-muted: #6b7280;
+  --claude-text-light: #9ca3af;
+  
+  /* Status Colors */
+  --claude-success: #10b981;
+  --claude-warning: #f59e0b;
+  --claude-error: #ef4444;
+  --claude-info: #3b82f6;
+}
+
+/* Typography Utilities */
+.font-space-grotesk { font-family: var(--font-space-grotesk); }
+.font-primary { font-family: var(--font-primary); }
+
+/* Utility Classes for Claude Colors */
+.text-claude-primary { color: var(--claude-crail); }
+.text-claude-secondary { color: var(--claude-cloudy); }
+.text-claude-muted { color: var(--claude-text-muted); }
+
+.bg-claude-primary { background-color: var(--claude-crail); }
+.bg-claude-secondary { background-color: var(--claude-cloudy); }
+.bg-claude-background { background-color: var(--claude-pampas); }
+.bg-claude-surface { background-color: var(--claude-white); }
+
+.border-claude-primary { border-color: var(--claude-crail); }
+.border-claude-secondary { border-color: var(--claude-cloudy); }
+
+/* Hover States */
+.hover\:bg-claude-primary-dark:hover { background-color: var(--claude-crail-dark); }
+.hover\:bg-claude-secondary-dark:hover { background-color: var(--claude-cloudy-dark); }
+.hover\:text-claude-primary:hover { color: var(--claude-crail); }
+
+/* Focus States */
+.focus\:ring-claude-primary:focus { 
+  --tw-ring-color: var(--claude-crail);
+  --tw-ring-opacity: 0.5;
+}
+
+/* Gradient Utilities */
+.bg-gradient-claude {
+  background: linear-gradient(135deg, var(--claude-crail), var(--claude-crail-dark));
+}
+
+.bg-gradient-claude-subtle {
+  background: linear-gradient(135deg, var(--claude-pampas), var(--claude-white));
+}
+
+/* Shadow Utilities */
+.shadow-claude {
+  box-shadow: 0 4px 6px -1px rgba(193, 95, 60, 0.1), 0 2px 4px -1px rgba(193, 95, 60, 0.06);
+}
+
+.shadow-claude-lg {
+  box-shadow: 0 10px 15px -3px rgba(193, 95, 60, 0.1), 0 4px 6px -2px rgba(193, 95, 60, 0.05);
+}

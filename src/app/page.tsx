@@ -1,103 +1,137 @@
-import Image from "next/image";
+import ChladniPatternsVisualization from '@/components/ChladniPatternsVisualization';
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-claude-background flex">
+      {/* Left Content Area */}
+      <div className="flex-1 p-8 space-y-16 overflow-y-auto">
+        
+        {/* Section 1 - Hero */}
+        <section className="max-w-4xl">
+          <h1 className="text-6xl font-bold text-claude-primary mb-6">
+            Chladni Patterns
+          </h1>
+          <h2 className="text-2xl text-claude-text-secondary mb-4">
+            The Science of Sound and Vibration
+          </h2>
+          <p className="text-lg text-claude-text-muted leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </section>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        {/* Section 2 - History */}
+        <section className="max-w-4xl">
+          <h2 className="text-4xl font-bold text-claude-text-primary mb-4">
+            Historical Discovery
+          </h2>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Ernst Chladni's Revolutionary Work
+          </h3>
+          <p className="text-lg text-claude-text-muted leading-relaxed mb-4">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore 
+            eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
+            sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <p className="text-claude-text-muted leading-relaxed">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium 
+            doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore 
+            veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+          </p>
+        </section>
+
+        {/* Section 3 - Physics */}
+        <section className="max-w-4xl">
+          <h2 className="text-4xl font-bold text-claude-text-primary mb-4">
+            The Physics Behind It
+          </h2>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Standing Waves and Nodal Patterns
+          </h3>
+          <p className="text-lg text-claude-text-muted leading-relaxed mb-4">
+            Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
+            sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. 
+            Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.
+          </p>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Mathematical Foundations
+          </h3>
+          <p className="text-claude-text-muted leading-relaxed">
+            Consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt 
+            ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
+            quis nostrum exercitationem ullam corporis suscipit laboriosam.
+          </p>
+        </section>
+
+        {/* Section 4 - Applications */}
+        <section className="max-w-4xl">
+          <h2 className="text-4xl font-bold text-claude-text-primary mb-4">
+            Modern Applications
+          </h2>
+          <h3 className="text-xl text-claude-primary mb-3">
+            From Science to Art
+          </h3>
+          <p className="text-lg text-claude-text-muted leading-relaxed mb-4">
+            At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis 
+            praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias 
+            excepturi sint occaecati cupiditate non provident.
+          </p>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Engineering and Design
+          </h3>
+          <p className="text-claude-text-muted leading-relaxed">
+            Similique sunt in culpa qui officia deserunt mollitia animi, id est laborum 
+            et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. 
+            Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit.
+          </p>
+        </section>
+
+        {/* Section 5 - Interactive Demo */}
+        <section className="max-w-4xl">
+          <h2 className="text-4xl font-bold text-claude-text-primary mb-4">
+            Interactive Visualization
+          </h2>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Explore the Patterns Yourself
+          </h3>
+          <p className="text-lg text-claude-text-muted leading-relaxed mb-4">
+            Quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, 
+            omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis 
+            aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint.
+          </p>
+          <p className="text-claude-text-muted leading-relaxed">
+            Et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, 
+            ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus 
+            asperiores repellat.
+          </p>
+        </section>
+
+        {/* Section 6 - Conclusion */}
+        <section className="max-w-4xl">
+          <h2 className="text-4xl font-bold text-claude-text-primary mb-4">
+            The Beauty of Science
+          </h2>
+          <h3 className="text-xl text-claude-primary mb-3">
+            Where Physics Meets Art
+          </h3>
+          <p className="text-lg text-claude-text-muted leading-relaxed mb-4">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium 
+            doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore 
+            veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+          </p>
+          <p className="text-claude-text-muted leading-relaxed">
+            Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
+            sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+          </p>
+        </section>
+
+      </div>
+
+      {/* Right Canvas Area */}
+      <div className="w-1/2 h-screen sticky top-0">
+        <ChladniPatternsVisualization />
+      </div>
     </div>
   );
 }
